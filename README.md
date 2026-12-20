@@ -1,18 +1,14 @@
-\<div align="center">
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=SHANID%20KURIKKAL&fontSize=42&fontColor=e6edf3&fontAlignY=45&desc=DEVELOPER%20%2F%20BUILDER%20%2F%20EXPLORER&descSize=12&descAlignY=68&descColor=8b949e)
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=SHANID%20KURIKKAL&fontSize=42&fontColor=e6edf3&fontAlignY=45&desc=DEVELOPER%20%2F%20BUILDER%20%2F%20EXPLORER&descSize=12&descAlignY=68&descColor=8b949e](https://capsule-render.vercel.app/api?type=rect\&color=0d1117\&height=180\&section=header\&text=SHANID%20KURIKKAL\&fontSize=42\&fontColor=e6edf3\&fontAlignY=45\&desc=DEVELOPER%20%2F%20BUILDER%20%2F%20EXPLORER\&descSize=12\&descAlignY=68\&descColor=8b949e)" width="100%" />
+### Building things. Breaking limits. Learning constantly.
 
-### `Building things. Breaking limits. Learning constantly.`
-
-
-\
-
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-shanid--droid-0d1117?style=flat-square&logo=github)](https://github.com/shanid-droid)
+![Location](https://img.shields.io/badge/Location-Kerala%2C%20India-315b45?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-Development-315b45?style=flat-square)
 
 ---
 
-## `01 / ABOUT ME`
+## 01 / ABOUT ME
 
 Hey, I'm **Shanid**, a developer and technology enthusiast from Kerala, India.
 
@@ -28,21 +24,19 @@ I'm interested in building digital experiences, experimenting with technology, a
 
 ---
 
-## `02 / TECH STACK`
+## 02 / TECH STACK
 
 **Languages**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,cpp,html,css,js,ts&theme=dark](https://skillicons.dev/icons?i=python,cpp,html,css,js,ts\&theme=dark)" /> \</p>
+![Skills](https://skillicons.dev/icons?i=python,cpp,html,css,js,ts&theme=dark)
 
 **Tools & Technologies**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,nextjs,react,supabase,vercel&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,nextjs,react,supabase,vercel\&theme=dark)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,nextjs,react,supabase,vercel&theme=dark)
 
 ---
 
-## `03 / SELECTED PROJECTS`
+## 03 / SELECTED PROJECTS
 
 ### ◈ ISOMER LAB
 
@@ -70,36 +64,24 @@ My personal developer portfolio and digital identity.
 
 ---
 
-## `04 / GITHUB ACTIVITY`
+## 04 / GITHUB ACTIVITY
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shanid-droid&show_icons=true&hide_border=true&bg_color=0d1117&title_color=90a699&icon_color=90a699&text_color=c9d1d9)
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=shanid-droid&show_icons=true&hide_border=true&bg_color=0d1117&title_color=90a699&icon_color=90a699&text_color=c9d1d9](https://github-readme-stats.vercel.app/api?username=shanid-droid\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=90a699\&icon_color=90a699\&text_color=c9d1d9)" width="49%" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shanid-droid&layout=compact&hide_border=true&bg_color=0d1117&title_color=90a699&text_color=c9d1d9)
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shanid-droid&layout=compact&hide_border=true&bg_color=0d1117&title_color=90a699&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/top-langs/?username=shanid-droid\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=90a699\&text_color=c9d1d9)" width="49%" />
-
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=shanid-droid&hide_border=true&background=0d1117&ring=90a699&fire=90a699&currStreakLabel=90a699&sideLabels=c9d1d9&dates=8b949e](https://github-readme-streak-stats.herokuapp.com/?user=shanid-droid\&hide_border=true\&background=0d1117\&ring=90a699\&fire=90a699\&currStreakLabel=90a699\&sideLabels=c9d1d9\&dates=8b949e)" width="70%" />
-
-\</div>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shanid-droid&hide_border=true&background=0d1117&ring=90a699&fire=90a699&currStreakLabel=90a699&sideLabels=c9d1d9&dates=8b949e)
 
 ---
 
-## `05 / CONNECT`
-
-\<div align="center">
+## 05 / CONNECT
 
 **Have an idea? Let's build something.**
 
-
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-0d1117?style=for-the-badge&logo=github)](https://github.com/shanid-droid)
 
 ---
 
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=65&section=footer&text=END%20OF%20TRANSMISSION.&fontSize=13&fontColor=90a699](https://capsule-render.vercel.app/api?type=rect\&color=0d1117\&height=65\&section=footer\&text=END%20OF%20TRANSMISSION.\&fontSize=13\&fontColor=90a699)" width="100%" />
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=65&section=footer&text=END%20OF%20TRANSMISSION.&fontSize=13&fontColor=90a699)
 
 `© 2026 SHANID KURIKKAL` · `BUILT WITH CURIOSITY`
-
-\</div>
